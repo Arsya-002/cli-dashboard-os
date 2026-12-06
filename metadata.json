@@ -1,0 +1,6 @@
+{
+  "name": "Solo Leveling Productivity Terminal",
+  "description": "A gamified productivity terminal with RPG progression, a shadow army, workout and sleep tracking, and a command parser interface inspired by Solo Leveling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
